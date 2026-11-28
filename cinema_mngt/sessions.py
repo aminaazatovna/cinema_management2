@@ -61,3 +61,29 @@ def show_sessions(sessions, movies, halls):
         movie = next((m["title"] for m in movies if m["id"] == s["movie_id"]), "Удалённый фильм")
         hall = next((h["name"] for h in halls if h["id"] == s["hall_id"]), "Неизвестный зал")
         print(f"ID: {s['id']} | Фильм: {movie} | Зал: {hall} | Время: {s['time']} | Цена: {s['price']} сом")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        g
